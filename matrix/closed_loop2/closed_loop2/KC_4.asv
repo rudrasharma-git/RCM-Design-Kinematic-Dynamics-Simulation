@@ -1,0 +1,2 @@
+function[FTT]= KC_4(n)
+syms 
