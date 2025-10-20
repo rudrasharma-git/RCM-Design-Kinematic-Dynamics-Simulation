@@ -1,0 +1,1374 @@
+SOLIDWORKS Motion Mechanism
+!
+!-------------------------------- SYSTEM UNITS ---------------------------------
+!
+UNITS/
+, FORCE = NEWTON
+, MASS = KILOGRAM
+, LENGTH = METER
+, TIME = SECOND
+!
+!----------------------------------- PARTS -------------------------------------
+!
+!----------------------------------- Ground ------------------------------------
+!
+!Mechanism simTime 10
+!Mechanism simFrames 250
+!                            adams_view_name='ground'
+PART/1
+, GROUND
+!
+!                          adams_view_name='MARKER_65'
+MARKER/65
+, PART = 1
+, QP = -0.0419283308, 0.0763934494, 0.0672136777
+, REULER = -90D, 90D, 90D
+!
+!                          adams_view_name='MARKER_67'
+MARKER/67
+, PART = 1
+, QP = 0.0980716692, 0.0388934494, 0.0672136777
+, REULER = 90D, 90D, -90D
+!
+!                          adams_view_name='MARKER_69'
+MARKER/69
+, PART = 1
+, QP = 0.0930716692, 0.0763934494, 0.0672136777
+, REULER = -90D, 90D, 90D
+!
+!                          adams_view_name='MARKER_77'
+MARKER/77
+, PART = 1
+, QP = 0.0930716692, 0.0763934494, 0.0672136777
+, REULER = -90D, 90D, 90D
+!
+!                          adams_view_name='MARKER_79'
+MARKER/79
+, PART = 1
+, QP = -0.0369283308, 0.0438934494, 0.0672136777
+, REULER = 90D, 90D, -90D
+!
+!                          adams_view_name='MARKER_81'
+MARKER/81
+, PART = 1
+, QP = -0.0419283308, 0.0763934494, 0.0672136777
+, REULER = -90D, 90D, 90D
+!
+!                          adams_view_name='MARKER_84'
+MARKER/84
+, PART = 1
+, QP = 0.0246043656, 0.134211903, 0.0672136775
+!
+!                        adams_view_name='base2-2_Origin'
+MARKER/10006
+, PART = 1
+, QP = 0.0255716692, 0.0013934495, 0.0672136777
+, REULER = -180D, 90D, 0D
+!
+!                           adams_view_name='_Origin'
+MARKER/10025
+, PART = 1
+!
+!                         adams_view_name='MARKER_10042'
+MARKER/10042
+, PART = 1
+, QP = 0.0255716692, 0.0013934495, 0.0672136777
+, REULER = -180D, 90D, 0D
+!
+!                    adams_view_name='base2_2_graphic_body1'
+GRAPHICS/9
+, EXTERNAL
+, RM = 10042
+, FILE = Assembly_SW_part8_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='ARCM-4'
+PART/2
+, QG = 0.2603377472, 0.2146642856, 0.044973944
+, REULER = -112.6141395D, 0D, 0D
+, MASS = 0.0015535259
+, CM = 10001
+, IP = 2.631668901E-08, 1.330939812E-06, 1.332565899E-06
+!
+!                           adams_view_name='MARKER_1'
+MARKER/1
+, PART = 2
+, QP = 5.071416563E-04, 0.0049497698, 0.0222397333
+, REULER = 180D, 89.99999993D, -89.99999997D
+!
+!                           adams_view_name='MARKER_6'
+MARKER/6
+, PART = 2
+, QP = 5.071416635E-04, 0.0039497698, 0.0197397333
+, REULER = 180D, 89.99999993D, -89.99999997D
+!
+!                           adams_view_name='MARKER_8'
+MARKER/8
+, PART = 2
+, QP = 5.07141671E-04, -0.0020502302, 0.0172397333
+, REULER = -67.38586047D, 180D, 0D
+!
+!                          adams_view_name='MARKER_10'
+MARKER/10
+, PART = 2
+, QP = 5.071416638E-04, 0.0029497698, 0.0197397333
+, REULER = 180D, 89.99999993D, -89.99999997D
+!
+!                        adams_view_name='ARCM-4_Origin'
+MARKER/10000
+, PART = 2
+!
+!                              adams_view_name='cm'
+MARKER/10001
+, PART = 2
+, QP = 0.0061191548, 0.0052849094, 0.0222494081
+, REULER = 88.85722538D, 0.0065505502D, -90D
+!
+!                         adams_view_name='MARKER_10038'
+MARKER/10038
+, PART = 2
+, QP = 0.0030969438, -0.0304077018, 0.0236851128
+, REULER = -166.819358D, 90.09227084D, -179.4446699D
+!
+!                         adams_view_name='MARKER_10039'
+MARKER/10039
+, PART = 2
+, QP = 0.1505036287, -0.0020153282, 0.0222339983
+, REULER = -171.3891558D, 90.13622386D, -89.45378683D
+!
+!                adams_view_name='lapa_holder_2_1_graphic_body1'
+GRAPHICS/2
+, EXTERNAL
+, RM = 10038
+, FILE = Assembly_SW_part18_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!                     adams_view_name='lapa_1_graphic_body1'
+GRAPHICS/4
+, EXTERNAL
+, RM = 10039
+, FILE = Assembly_SW_part19_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                         adams_view_name='a0mm__nut-4'
+PART/3
+, QG = 0.2678632191, 0.2380623801, 0.0672136772
+, MASS = 6.277810282E-04
+, CM = 10003
+, IP = 1.428423395E-08, 1.428423395E-08, 4.721541379E-09
+!
+!                          adams_view_name='MARKER_14'
+MARKER/14
+, PART = 3
+, QP = -0.075, 1.51952062E-11, 0.005
+!
+!                          adams_view_name='MARKER_18'
+MARKER/18
+, PART = 3
+, REULER = 180D, 180D, 0D
+!
+!                      adams_view_name='10mm, nut-4_Origin'
+MARKER/10002
+, PART = 3
+!
+!                              adams_view_name='cm'
+MARKER/10003
+, PART = 3
+!
+!                         adams_view_name='MARKER_10040'
+MARKER/10040
+, PART = 3
+, QP = -0.0386072255, 0.0110796396, 0.0016973464
+, REULER = 0D, 0.5629433445D, -1.360780072E-05D
+!
+!                  adams_view_name='a0mm__nut_4_graphic_body1'
+GRAPHICS/6
+, EXTERNAL
+, RM = 10040
+, FILE = Assembly_SW_part14_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                         adams_view_name='a0mm__nut-3'
+PART/4
+, QG = 5.716692407E-04, 0.0765171935, 0.0672136777
+, MASS = 0.0010126261
+, CM = 10005
+, IP = 5.847266167E-08, 5.847266167E-08, 7.078717617E-09
+!
+!                          adams_view_name='MARKER_52'
+MARKER/52
+, PART = 4
+, QP = 1.650697808E-15, -0.0033333333, 0.01
+!
+!                          adams_view_name='MARKER_54'
+MARKER/54
+, PART = 4
+!
+!                      adams_view_name='20mm, nut-3_Origin'
+MARKER/10004
+, PART = 4
+!
+!                              adams_view_name='cm'
+MARKER/10005
+, PART = 4
+!
+!                         adams_view_name='MARKER_10041'
+MARKER/10041
+, PART = 4
+, QP = 1.53707342E-15, -5.941801232E-09, 1.212664213E-06
+, REULER = 0D, 0.5629433445D, -1.039373676E-04D
+!
+!                  adams_view_name='a0mm__nut_3_graphic_body1'
+GRAPHICS/8
+, EXTERNAL
+, RM = 10041
+, FILE = Assembly_SW_part11_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                        adams_view_name='a0mm__nut-3_2'
+PART/5
+, QG = 0.1178632191, 0.2380623801, 0.0672136772
+, REULER = 0.2487871144D, 0D, 0D
+, MASS = 6.277810282E-04
+, CM = 10008
+, IP = 1.428423395E-08, 1.428423395E-08, 4.721541379E-09
+!
+!                          adams_view_name='MARKER_26'
+MARKER/26
+, PART = 5
+, QP = -0.0339961837, -0.0806257372, -0.0049999997
+, REULER = 179.7512129D, 180D, 0D
+!
+!                          adams_view_name='MARKER_28'
+MARKER/28
+, PART = 5
+, REULER = 179.7512129D, 180D, 0D
+!
+!                      adams_view_name='10mm, nut-3_Origin'
+MARKER/10007
+, PART = 5
+!
+!                              adams_view_name='cm'
+MARKER/10008
+, PART = 5
+!
+!                         adams_view_name='MARKER_10043'
+MARKER/10043
+, PART = 5
+, QP = -0.0385587522, 0.0112471731, 0.0016973464
+, REULER = -0.2487871141D, 0.5629433445D, 0.2487284616D
+!
+!                  adams_view_name='a0mm__nut_3_graphic_body1'
+GRAPHICS/11
+, EXTERNAL
+, RM = 10043
+, FILE = Assembly_SW_part22_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                         adams_view_name='base_1_new-1'
+PART/6
+, QG = 0.0255716692, 0.0565171935, 0.0672136778
+, REULER = -180D, 90.00000018D, -180D
+, MASS = 0.1314117689
+, CM = 10010
+, IP = 5.44756999E-05, 2.894247303E-04, 3.075483964E-04
+!
+!                          adams_view_name='MARKER_47'
+MARKER/47
+, PART = 6
+, QP = 0.025, 0.01, 0.0166666667
+, REULER = 180D, 90D, 0D
+!
+!                          adams_view_name='MARKER_49'
+MARKER/49
+, PART = 6
+, QP = 0.025, -0.0075, 0.02
+, REULER = 0D, 90D, 0D
+!
+!                          adams_view_name='MARKER_51'
+MARKER/51
+, PART = 6
+, QP = -0.025, -0.01, 0.0166666667
+, REULER = 0D, 90D, 0D
+!
+!                          adams_view_name='MARKER_53'
+MARKER/53
+, PART = 6
+, QP = -0.025, -0.0075, 0.02
+, REULER = 0D, 90D, 0D
+!
+!                          adams_view_name='MARKER_57'
+MARKER/57
+, PART = 6
+, QP = 0.025, 0.0075, 0.02
+, REULER = 0D, 90D, 0D
+!
+!                          adams_view_name='MARKER_61'
+MARKER/61
+, PART = 6
+, QP = -0.025, 0.0075, 0.02
+, REULER = 0D, 90D, 0D
+!
+!                          adams_view_name='MARKER_63'
+MARKER/63
+, PART = 6
+, QP = -0.0525, 0, 0.0176666667
+, REULER = 90D, 90D, 1.788391767E-07D
+!
+!                          adams_view_name='MARKER_71'
+MARKER/71
+, PART = 6
+, QP = 0.025, -0.0025, 0.02
+, REULER = 180D, 90D, 0D
+!
+!                          adams_view_name='MARKER_73'
+MARKER/73
+, PART = 6
+, QP = -0.025, -0.005, 0.0166666667
+, REULER = 180D, 90D, 0D
+!
+!                          adams_view_name='MARKER_75'
+MARKER/75
+, PART = 6
+, QP = -0.025, -0.0075, 0.02
+, REULER = 0D, 90D, 0D
+!
+!                          adams_view_name='MARKER_78'
+MARKER/78
+, PART = 6
+, QP = 0.0575, 0, 0.019876256
+, REULER = -90D, 90D, -1.788391802E-07D
+!
+!                          adams_view_name='MARKER_80'
+MARKER/80
+, PART = 6
+, QP = -0.0625, 1.016160073E-10, -0.012623744
+, REULER = 90D, 90D, 1.788391767E-07D
+!
+!                          adams_view_name='MARKER_82'
+MARKER/82
+, PART = 6
+, QP = -0.0575, 0, 0.019876256
+, REULER = -90D, 90D, -1.788391802E-07D
+!
+!                     adams_view_name='base 1 new-1_Origin'
+MARKER/10009
+, PART = 6
+!
+!                              adams_view_name='cm'
+MARKER/10010
+, PART = 6
+, QP = -3.248695826E-05, 0, -6.839715635E-04
+, REULER = 90D, 0.0247371777D, -90D
+!
+!                         adams_view_name='MARKER_10044'
+MARKER/10044
+, PART = 6
+, QP = 0, 1.952854059E-04, 9.593687251E-07
+, REULER = 0D, 0.5629435234D, 0D
+!
+!                  adams_view_name='base_1_new_1_graphic_body1'
+GRAPHICS/13
+, EXTERNAL
+, RM = 10044
+, FILE = Assembly_SW_part5_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                        adams_view_name='a0mm__nut-4_2'
+PART/7
+, QG = 0.0505716692, 0.0765171935, 0.0672136777
+, MASS = 0.0010126261
+, CM = 10012
+, IP = 5.847266167E-08, 5.847266167E-08, 7.078717617E-09
+!
+!                          adams_view_name='MARKER_48'
+MARKER/48
+, PART = 7
+, QP = 1.61676228E-15, -0.0033333334, -0.01
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_50'
+MARKER/50
+, PART = 7
+!
+!                      adams_view_name='20mm, nut-4_Origin'
+MARKER/10011
+, PART = 7
+!
+!                              adams_view_name='cm'
+MARKER/10012
+, PART = 7
+!
+!                         adams_view_name='MARKER_10045'
+MARKER/10045
+, PART = 7
+, QP = 1.589006704E-15, -5.941802328E-09, 1.212664222E-06
+, REULER = 0D, 0.5629433445D, -4.433826792E-04D
+!
+!                  adams_view_name='a0mm__nut_4_graphic_body1'
+GRAPHICS/15
+, EXTERNAL
+, RM = 10045
+, FILE = Assembly_SW_part2_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                         adams_view_name='a0mm__nut-1'
+PART/8
+, QG = 0.048637062, 0.1919066125, 0.0672136774
+, MASS = 6.277810282E-04
+, CM = 10014
+, IP = 1.428423395E-08, 1.428423395E-08, 4.721541379E-09
+!
+!                          adams_view_name='MARKER_38'
+MARKER/38
+, PART = 8
+, QP = 0.1, 1.522676429E-11, 0.005
+!
+!                          adams_view_name='MARKER_40'
+MARKER/40
+, PART = 8
+, REULER = 180D, 180D, 0D
+!
+!                      adams_view_name='10mm, nut-1_Origin'
+MARKER/10013
+, PART = 8
+!
+!                              adams_view_name='cm'
+MARKER/10014
+, PART = 8
+!
+!                         adams_view_name='MARKER_10046'
+MARKER/10046
+, PART = 8
+, QP = -0.0275765897, 0.0079140266, 0.0012127377
+, REULER = 0D, 0.5629433445D, -3.269586045E-04D
+!
+!                  adams_view_name='a0mm__nut_1_graphic_body1'
+GRAPHICS/17
+, EXTERNAL
+, RM = 10046
+, FILE = Assembly_SW_part16_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                         adams_view_name='a0mm__nut-5'
+PART/9
+, QG = 0.248637062, 0.1919066125, 0.0672136774
+, REULER = 0.0029779274D, 0D, 0D
+, MASS = 6.277810282E-04
+, CM = 10016
+, IP = 1.428423395E-08, 1.428423395E-08, 4.721541379E-09
+!
+!                          adams_view_name='MARKER_12'
+MARKER/12
+, PART = 9
+, QP = -0.0999999999, 5.197478989E-06, 0.005
+, REULER = -0.0029779274D, 0D, 0D
+!
+!                          adams_view_name='MARKER_16'
+MARKER/16
+, PART = 9
+, REULER = 179.9970221D, 180D, 0D
+!
+!                      adams_view_name='10mm, nut-5_Origin'
+MARKER/10015
+, PART = 9
+!
+!                              adams_view_name='cm'
+MARKER/10016
+, PART = 9
+!
+!                         adams_view_name='MARKER_10047'
+MARKER/10047
+, PART = 9
+, QP = -0.0275761783, 0.0079154598, 0.0012127377
+, REULER = -0.0029779271D, 0.5629433445D, 0.0029740768D
+!
+!                  adams_view_name='a0mm__nut_5_graphic_body1'
+GRAPHICS/19
+, EXTERNAL
+, RM = 10047
+, FILE = Assembly_SW_part13_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                       adams_view_name='Long_Vertical-1'
+PART/10
+, QG = 0.0842174442, 0.1572897868, 0.0647136775
+, REULER = 67.38586047D, 0D, 0D
+, MASS = 0.0085654314
+, CM = 10018
+, IP = 9.144780256E-08, 2.227855257E-05, 2.233431107E-05
+!
+!                          adams_view_name='MARKER_25'
+MARKER/25
+, PART = 10
+, QP = -7.203349028E-12, -3.000516502E-12, -0.0025
+, REULER = 112.6141395D, 180D, 0D
+!
+!                          adams_view_name='MARKER_29'
+MARKER/29
+, PART = 10
+, QP = 7.203376784E-12, 3.000558135E-12, 0.0025
+, REULER = -67.38586047D, 0D, 0D
+!
+!                          adams_view_name='MARKER_31'
+MARKER/31
+, PART = 10
+, QP = 0.0875, 0, -2.521182291E-10
+, REULER = 112.6141395D, 180D, 0D
+!
+!                          adams_view_name='MARKER_33'
+MARKER/33
+, PART = 10
+, QP = -7.203349028E-12, -3.000516502E-12, -0.0025
+, REULER = 112.6141395D, 180D, 0D
+!
+!                          adams_view_name='MARKER_41'
+MARKER/41
+, PART = 10
+, QP = 7.203376784E-12, 3.000558135E-12, 0.0025
+, REULER = -67.38586047D, 0D, 0D
+!
+!                          adams_view_name='MARKER_43'
+MARKER/43
+, PART = 10
+, QP = 0.0375, 0, -1.080506656E-10
+, REULER = 112.6141395D, 180D, 0D
+!
+!                          adams_view_name='MARKER_56'
+MARKER/56
+, PART = 10
+, QP = -0.0971130785, 0.0230778838, 0.0025000003
+, REULER = 112.6141395D, 180D, 0D
+!
+!                          adams_view_name='MARKER_58'
+MARKER/58
+, PART = 10
+, QP = -0.0875, 0, 2.521182152E-10
+, REULER = -67.38586047D, 0D, 0D
+!
+!                    adams_view_name='Long Vertical-1_Origin'
+MARKER/10017
+, PART = 10
+!
+!                              adams_view_name='cm'
+MARKER/10018
+, PART = 10
+, QP = -8.424380819E-04, 0, 0
+!
+!                         adams_view_name='MARKER_10048'
+MARKER/10048
+, PART = 10
+, QP = -0.0022861217, 0.019959094, 8.494017737E-04
+, REULER = -67.38586047D, 0.5629433445D, 80.56605532D
+!
+!                adams_view_name='Long_Vertical_1_graphic_body1'
+GRAPHICS/21
+, EXTERNAL
+, RM = 10048
+, FILE = Assembly_SW_part10_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                         adams_view_name='Base_Link-1'
+PART/11
+, QG = 0.0255716692, 0.0765171935, 0.0697136777
+, MASS = 0.002507854
+, CM = 10020
+, IP = 2.733381027E-08, 5.739092155E-07, 5.907936341E-07
+!
+!                          adams_view_name='MARKER_55'
+MARKER/55
+, PART = 11
+, QP = 0, -7.803327429E-12, -0.0025
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_59'
+MARKER/59
+, PART = 11
+, QP = 0, -7.803327429E-12, -0.0025
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_72'
+MARKER/72
+, PART = 11
+, QP = 0.025, 2.34921943E-11, 0.0075
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_74'
+MARKER/74
+, PART = 11
+, QP = -0.025, -0.0033333333, 0.0025
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_76'
+MARKER/76
+, PART = 11
+, QP = -0.025, -1.346145417E-15, 0
+!
+!                      adams_view_name='Base Link-1_Origin'
+MARKER/10019
+, PART = 11
+!
+!                              adams_view_name='cm'
+MARKER/10020
+, PART = 11
+!
+!                         adams_view_name='MARKER_10049'
+MARKER/10049
+, PART = 11
+, QP = 1.331157407E-13, -2.456247481E-05, 1.094871232E-06
+, REULER = -3.139293982E-07D, 0.5629433445D, 2.869002329E-07D
+!
+!                  adams_view_name='Base_Link_1_graphic_body1'
+GRAPHICS/23
+, EXTERNAL
+, RM = 10049
+, FILE = Assembly_SW_part7_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                         adams_view_name='a0mm__nut-2'
+PART/12
+, QG = 0.098637062, 0.1919066125, 0.0672136774
+, REULER = 0.0097132184D, 0D, 0D
+, MASS = 6.277810282E-04
+, CM = 10022
+, IP = 1.428423395E-08, 1.428423395E-08, 4.721541379E-09
+!
+!                          adams_view_name='MARKER_34'
+MARKER/34
+, PART = 12
+, QP = -0.0144254861, -0.0346143807, -0.0049999999
+, REULER = 179.9902868D, 180D, 0D
+!
+!                          adams_view_name='MARKER_36'
+MARKER/36
+, PART = 12
+, REULER = 179.9902868D, 180D, 0D
+!
+!                      adams_view_name='10mm, nut-2_Origin'
+MARKER/10021
+, PART = 12
+!
+!                              adams_view_name='cm'
+MARKER/10022
+, PART = 12
+!
+!                         adams_view_name='MARKER_10050'
+MARKER/10050
+, PART = 12
+, QP = -0.0275752476, 0.0079187014, 0.0012127377
+, REULER = -0.0097132181D, 0.5629433445D, 0.0097977894D
+!
+!                  adams_view_name='a0mm__nut_2_graphic_body1'
+GRAPHICS/25
+, EXTERNAL
+, RM = 10050
+, FILE = Assembly_SW_part21_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                        adams_view_name='a0mm__nut-2_2'
+PART/13
+, QG = -0.0369283308, 0.0763934494, 0.0672136777
+, REULER = 90D, 90D, -90D
+, MASS = 0.0010126261
+, CM = 10024
+, IP = 5.847266167E-08, 5.847266167E-08, 7.078717617E-09
+!
+!                          adams_view_name='MARKER_64'
+MARKER/64
+, PART = 13
+, QP = -7.428904714E-12, -0.0022095893, 0.01
+!
+!                          adams_view_name='MARKER_66'
+MARKER/66
+, PART = 13
+, REULER = 180D, 180D, 0D
+!
+!                      adams_view_name='20mm, nut-2_Origin'
+MARKER/10023
+, PART = 13
+!
+!                              adams_view_name='cm'
+MARKER/10024
+, PART = 13
+!
+!                         adams_view_name='MARKER_10051'
+MARKER/10051
+, PART = 13
+!
+!                  adams_view_name='a0mm__nut_2_graphic_body1'
+GRAPHICS/27
+, EXTERNAL
+, RM = 10051
+, FILE = Assembly_SW_part4_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                      adams_view_name='Short_Horizontal-1'
+PART/14
+, QG = 0.1928632191, 0.2380623801, 0.0697136772
+, MASS = 0.007507854
+, CM = 10027
+, IP = 7.94171436E-08, 1.424859579E-05, 1.429673021E-05
+!
+!                          adams_view_name='MARKER_13'
+MARKER/13
+, PART = 14
+, QP = 0, 7.803341306E-12, 0.0025
+!
+!                          adams_view_name='MARKER_19'
+MARKER/19
+, PART = 14
+, QP = 0, -7.803369062E-12, -0.0025
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_21'
+MARKER/21
+, PART = 14
+, QP = 0.075, -6.217248938E-14, 0
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_27'
+MARKER/27
+, PART = 14
+, QP = -0.075, 6.211697823E-14, 0
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_30'
+MARKER/30
+, PART = 14
+, QP = -0.1086457749, -0.0807725933, -0.0024999997
+!
+!                          adams_view_name='MARKER_32'
+MARKER/32
+, PART = 14
+, QP = -0.075, 6.211697823E-14, 0
+, REULER = 180D, 180D, 0D
+!
+!                  adams_view_name='Short Horizontal-1_Origin'
+MARKER/10026
+, PART = 14
+!
+!                              adams_view_name='cm'
+MARKER/10027
+, PART = 14
+!
+!                         adams_view_name='MARKER_10052'
+MARKER/10052
+, PART = 14
+, QP = -0.0386072255, 0.0110550769, 0.0016972258
+, REULER = 0D, 0.5629433445D, 0D
+!
+!               adams_view_name='Short_Horizontal_1_graphic_body1'
+GRAPHICS/29
+, EXTERNAL
+, RM = 10052
+, FILE = Assembly_SW_part15_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                          adams_view_name='End_Link-1'
+PART/15
+, QG = 0.2582501405, 0.2149844963, 0.0647136773
+, REULER = -112.6141395D, 0D, 0D
+, MASS = 0.002507854
+, CM = 10029
+, IP = 2.733381027E-08, 5.739092155E-07, 5.907936341E-07
+!
+!                           adams_view_name='MARKER_3'
+MARKER/3
+, PART = 15
+, REULER = 180D, 89.99999993D, -89.99999997D
+!
+!                           adams_view_name='MARKER_5'
+MARKER/5
+, PART = 15
+, REULER = 180D, 89.99999993D, -89.99999997D
+!
+!                           adams_view_name='MARKER_7'
+MARKER/7
+, PART = 15
+, QP = 7.20340454E-12, 3.000544258E-12, -0.0025
+, REULER = -67.38586047D, 180D, 0D
+!
+!                           adams_view_name='MARKER_9'
+MARKER/9
+, PART = 15
+, QP = 0, 0.005, 6.001102393E-12
+, REULER = 180D, 89.99999993D, -89.99999997D
+!
+!                          adams_view_name='MARKER_15'
+MARKER/15
+, PART = 15
+, QP = 0.025, 0, 7.203375396E-11
+, REULER = -67.38586047D, 180D, 0D
+!
+!                          adams_view_name='MARKER_17'
+MARKER/17
+, PART = 15
+, QP = -0.025, 0, -7.203375396E-11
+, REULER = -67.38586047D, 180D, 0D
+!
+!                          adams_view_name='MARKER_20'
+MARKER/20
+, PART = 15
+, QP = 0.0038392356, -0.0692336514, 0.0024999999
+, REULER = -67.38586047D, 180D, 0D
+!
+!                          adams_view_name='MARKER_22'
+MARKER/22
+, PART = 15
+, QP = -0.025, 0, -7.203375396E-11
+, REULER = -67.38586047D, 180D, 0D
+!
+!                          adams_view_name='MARKER_24'
+MARKER/24
+, PART = 15
+, QP = 0.025, 0, 7.203375396E-11
+, REULER = -67.38586047D, 180D, 0D
+!
+!                      adams_view_name='End Link-1_Origin'
+MARKER/10028
+, PART = 15
+!
+!                              adams_view_name='cm'
+MARKER/10029
+, PART = 15
+!
+!                         adams_view_name='MARKER_10053'
+MARKER/10053
+, PART = 15
+, QP = 0.0039352577, -0.0342088449, 0.0014551627
+, REULER = 112.6141395D, 0.5629433445D, -99.43394468D
+!
+!                   adams_view_name='End_Link_1_graphic_body1'
+GRAPHICS/31
+, EXTERNAL
+, RM = 10053
+, FILE = Assembly_SW_part12_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                       adams_view_name='Short_Vertical-1'
+PART/16
+, QG = 0.0246043656, 0.134211903, 0.0647136775
+, REULER = 67.38586047D, 0D, 0D
+, MASS = 0.006257854
+, CM = 10031
+, IP = 6.639631027E-08, 8.287180093E-06, 8.327502011E-06
+!
+!                          adams_view_name='MARKER_45'
+MARKER/45
+, PART = 16
+, QP = 0.0625, 0, -1.800844335E-10
+, REULER = 112.6141395D, 180D, 0D
+!
+!                          adams_view_name='MARKER_60'
+MARKER/60
+, PART = 16
+, QP = -0.0528869214, -0.0230778838, 0.0025000002
+, REULER = 112.6141395D, 180D, 0D
+!
+!                          adams_view_name='MARKER_62'
+MARKER/62
+, PART = 16
+, QP = -0.0625, 0, 1.800844474E-10
+, REULER = -67.38586047D, 0D, 0D
+!
+!                          adams_view_name='MARKER_83'
+MARKER/83
+, PART = 16
+, QP = 7.203349028E-12, 3.000551196E-12, 0.0025
+, REULER = -67.38586047D, 0D, 0D
+!
+!                   adams_view_name='Short Vertical-1_Origin'
+MARKER/10030
+, PART = 16
+!
+!                              adams_view_name='cm'
+MARKER/10031
+, PART = 16
+!
+!                         adams_view_name='MARKER_10054'
+MARKER/10054
+, PART = 16
+, QP = -0.0016264673, 0.0142591936, 6.070973957E-04
+, REULER = -67.38586047D, 0.5629433445D, 80.56605532D
+!
+!                adams_view_name='Short_Vertical_1_graphic_body1'
+GRAPHICS/33
+, EXTERNAL
+, RM = 10054
+, FILE = Assembly_SW_part9_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                      adams_view_name='Long_Horizontal-1'
+PART/17
+, QG = 0.148637062, 0.1919066125, 0.0697136774
+, MASS = 0.0098154314
+, CM = 10033
+, IP = 1.044686359E-07, 3.310918807E-05, 3.317275908E-05
+!
+!                          adams_view_name='MARKER_11'
+MARKER/11
+, PART = 17
+, QP = 0, 7.803369062E-12, 0.0025
+!
+!                          adams_view_name='MARKER_23'
+MARKER/23
+, PART = 17
+, QP = 0.1, -1.359190538E-13, 0
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_35'
+MARKER/35
+, PART = 17
+, QP = -0.05, 6.791789353E-14, 0
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_37'
+MARKER/37
+, PART = 17
+, QP = 0, 7.803369062E-12, 0.0025
+!
+!                          adams_view_name='MARKER_39'
+MARKER/39
+, PART = 17
+, QP = -0.1, 1.358635426E-13, 0
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_42'
+MARKER/42
+, PART = 17
+, QP = -0.0644196178, -0.0346168257, -0.0024999999
+!
+!                          adams_view_name='MARKER_44'
+MARKER/44
+, PART = 17
+, QP = -0.05, 6.791789353E-14, 0
+, REULER = 180D, 180D, 0D
+!
+!                          adams_view_name='MARKER_46'
+MARKER/46
+, PART = 17
+, QP = -0.1, 1.358635426E-13, 0
+, REULER = 180D, 180D, 0D
+!
+!                   adams_view_name='Long Horizontal-1_Origin'
+MARKER/10032
+, PART = 17
+!
+!                              adams_view_name='cm'
+MARKER/10033
+, PART = 17
+, QP = 9.802042395E-04, 0, 0
+!
+!                         adams_view_name='MARKER_10055'
+MARKER/10055
+, PART = 17
+, QP = -0.0275765897, 0.0078894639, 0.001212617
+, REULER = 0D, 0.5629433445D, 0D
+!
+!               adams_view_name='Long_Horizontal_1_graphic_body1'
+GRAPHICS/35
+, EXTERNAL
+, RM = 10055
+, FILE = Assembly_SW_part6_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='nut-1'
+PART/18
+, QG = 0.2536345638, 0.216907112, 0.0647136773
+, REULER = 67.38586047D, 89.99999993D, 90.00000001D
+, MASS = 3.769911184E-05
+, CM = 10035
+, IP = 4.618141201E-10, 4.618141201E-10, 1.884955592E-11
+!
+!                           adams_view_name='MARKER_2'
+MARKER/2
+, PART = 18
+, QP = 0.0025, -7.783607092E-12, 0.012
+, REULER = -180D, 0D, 0D
+!
+!                           adams_view_name='MARKER_4'
+MARKER/4
+, PART = 18
+, QP = 0, 0, 0.006
+, REULER = -180D, 0D, 0D
+!
+!                         adams_view_name='nut-1_Origin'
+MARKER/10034
+, PART = 18
+!
+!                              adams_view_name='cm'
+MARKER/10035
+, PART = 18
+, QP = 0, 0, 0.006
+!
+!                         adams_view_name='MARKER_10056'
+MARKER/10056
+, PART = 18
+, QP = 0.0014632149, 0.0050753659, -0.0340771186
+, REULER = -0.4046513762D, 13.18095926D, 0.6367912166D
+!
+!                     adams_view_name='nut_1_graphic_body1'
+GRAPHICS/37
+, EXTERNAL
+, RM = 10056
+, FILE = Assembly_SW_part20_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!------------------------------------ Part -------------------------------------
+!
+!                        adams_view_name='a0mm__nut-1_2'
+PART/19
+, QG = 0.0880716692, 0.0763934494, 0.0672136777
+, REULER = -90D, 90D, -90D
+, MASS = 0.0010126261
+, CM = 10037
+, IP = 5.847266167E-08, 5.847266167E-08, 7.078717617E-09
+!
+!                          adams_view_name='MARKER_68'
+MARKER/68
+, PART = 19
+, QP = -1.118355408E-12, 0.0375, -0.01
+, REULER = 0D, 180D, 0D
+!
+!                          adams_view_name='MARKER_70'
+MARKER/70
+, PART = 19
+, REULER = 180D, 0D, 0D
+!
+!                      adams_view_name='20mm, nut-1_Origin'
+MARKER/10036
+, PART = 19
+!
+!                              adams_view_name='cm'
+MARKER/10037
+, PART = 19
+!
+!                         adams_view_name='MARKER_10057'
+MARKER/10057
+, PART = 19
+!
+!                  adams_view_name='a0mm__nut_1_graphic_body1'
+GRAPHICS/39
+, EXTERNAL
+, RM = 10057
+, FILE = Assembly_SW_part3_solid1.xmt_bin
+, FACETING_TOLERANCE = 300.0028
+!
+!-------------------------------- CONSTRAINTS ----------------------------------
+!
+!                         adams_view_name='Concentric8'
+JOINT/1
+, CYLINDRICAL
+, I = 57
+, J = 58
+!
+!                         adams_view_name='Concentric17'
+JOINT/2
+, CYLINDRICAL
+, I = 23
+, J = 24
+!
+!                         adams_view_name='Coincident9'
+JOINT/3
+, PLANAR
+, I = 51
+, J = 52
+!
+!                         adams_view_name='Concentric19'
+JOINT/4
+, CYLINDRICAL
+, I = 17
+, J = 18
+!
+!                         adams_view_name='Coincident2'
+JOINT/5
+, PLANAR
+, I = 79
+, J = 80
+!
+!                         adams_view_name='Concentric11'
+JOINT/6
+, CYLINDRICAL
+, I = 45
+, J = 46
+!
+!                         adams_view_name='Coincident18'
+JOINT/7
+, PLANAR
+, I = 11
+, J = 12
+!
+!                         adams_view_name='Coincident3'
+JOINT/8
+, PLANAR
+, I = 73
+, J = 74
+!
+!                         adams_view_name='Concentric13'
+JOINT/9
+, CYLINDRICAL
+, I = 39
+, J = 40
+!
+!                         adams_view_name='Concentric21'
+JOINT/10
+, CYLINDRICAL
+, I = 5
+, J = 6
+!
+!                         adams_view_name='Coincident5'
+JOINT/11
+, PLANAR
+, I = 67
+, J = 68
+!
+!                         adams_view_name='Coincident13'
+JOINT/12
+, PLANAR
+, I = 33
+, J = 34
+!
+!                         adams_view_name='Concentric7'
+JOINT/13
+, CYLINDRICAL
+, I = 61
+, J = 62
+!
+!                         adams_view_name='Concentric16'
+JOINT/14
+, CYLINDRICAL
+, I = 27
+, J = 28
+!
+!                         adams_view_name='Coincident8'
+JOINT/15
+, PLANAR
+, I = 55
+, J = 56
+!
+!                         adams_view_name='Concentric18'
+JOINT/16
+, CYLINDRICAL
+, I = 21
+, J = 22
+!
+!                         adams_view_name='Concentric10'
+JOINT/17
+, CYLINDRICAL
+, I = 49
+, J = 50
+!
+!                         adams_view_name='Concentric20'
+JOINT/18
+, CYLINDRICAL
+, I = 15
+, J = 16
+!
+!                         adams_view_name='Concentric2'
+JOINT/19
+, CYLINDRICAL
+, I = 77
+, J = 78
+!
+!                         adams_view_name='Concentric12'
+JOINT/20
+, CYLINDRICAL
+, I = 43
+, J = 44
+!
+!                         adams_view_name='Coincident26'
+JOINT/21
+, PLANAR
+, I = 9
+, J = 10
+!
+!                         adams_view_name='Concentric4'
+JOINT/22
+, CYLINDRICAL
+, I = 71
+, J = 72
+!
+!                         adams_view_name='Coincident12'
+JOINT/23
+, PLANAR
+, I = 37
+, J = 38
+!
+!                         adams_view_name='Concentric22'
+JOINT/24
+, CYLINDRICAL
+, I = 3
+, J = 4
+!
+!                         adams_view_name='Concentric6'
+JOINT/25
+, CYLINDRICAL
+, I = 65
+, J = 66
+!
+!                         adams_view_name='Concentric15'
+JOINT/26
+, CYLINDRICAL
+, I = 31
+, J = 32
+!
+!                         adams_view_name='Coincident7'
+JOINT/27
+, PLANAR
+, I = 59
+, J = 60
+!
+!                         adams_view_name='Coincident15'
+JOINT/28
+, PLANAR
+, I = 25
+, J = 26
+!
+!                         adams_view_name='Concentric9'
+JOINT/29
+, CYLINDRICAL
+, I = 53
+, J = 54
+!
+!                         adams_view_name='Coincident16'
+JOINT/30
+, PLANAR
+, I = 19
+, J = 20
+!
+!                         adams_view_name='Concentric1'
+JOINT/31
+, CYLINDRICAL
+, I = 81
+, J = 82
+!
+!                         adams_view_name='Coincident10'
+JOINT/32
+, PLANAR
+, I = 47
+, J = 48
+!
+!                         adams_view_name='Coincident17'
+JOINT/33
+, PLANAR
+, I = 13
+, J = 14
+!
+!                         adams_view_name='Concentric3'
+JOINT/34
+, CYLINDRICAL
+, I = 75
+, J = 76
+!
+!                         adams_view_name='Coincident11'
+JOINT/35
+, PLANAR
+, I = 41
+, J = 42
+!
+!                         adams_view_name='Coincident27'
+JOINT/36
+, PLANAR
+, I = 7
+, J = 8
+!
+!                         adams_view_name='Concentric5'
+JOINT/37
+, CYLINDRICAL
+, I = 69
+, J = 70
+!
+!                         adams_view_name='Concentric14'
+JOINT/38
+, CYLINDRICAL
+, I = 35
+, J = 36
+!
+!                         adams_view_name='Coincident28'
+JOINT/39
+, PLANAR
+, I = 1
+, J = 2
+!
+!                         adams_view_name='Coincident6'
+JOINT/40
+, PLANAR
+, I = 63
+, J = 64
+!
+!                         adams_view_name='Coincident14'
+JOINT/41
+, PLANAR
+, I = 29
+, J = 30
+!
+!                     adams_view_name='RotaryMotor1_RotateZ'
+MOTION/1
+, I = 83
+, J = 84
+, B3
+, FUNCTION = SHF(TIME,0,45D,108D,135D,45D)
+!
+!----------------------------- ANALYSIS SETTINGS -------------------------------
+!
+INTEGRATOR/
+, GSTIFF
+, ERROR = 1.0E-04
+, PATTERN = T:T:T:T:T:T:T:T:T:T
+, MAXIT = 25
+, HINIT = 1.0E-04
+, HMAX = 0.01
+, HMIN = 1.0E-07
+!
+KINEMATICS/
+, HMAX = 0.01
+!
+EQUILIBRIUM/
+!
+OUTPUT/
+, REQSAVE
+, GRSAVE
+, NOSEPARATOR
+!
+RESULTS/
+, FORMATTED
+, XRF
+!
+PREFERENCES/
+, CONTACT_FACETING_TOLERANCE = 900
+!
+END
